@@ -4,59 +4,111 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Paradox House</title>
+  <meta name="description" content="Privacy Policy for Paradox House: offline-first local saves, zero tracking, zero analytics, and ad-free paid and demo editions.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
-  <style>
-    :root { color-scheme: dark light; --bg: #0A1517; --panel: #0D1B1F; --ink: #EFE8D8; --ink-2: #BDB7A8; --line: rgba(207, 168, 94, 0.32); --brass: #CFA85E; }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #E7EDE9; --panel: #F1F5F2; --ink: #0F2120; --ink-2: #344543; --line: rgba(128, 92, 30, 0.38); --brass: #7A5616; }
-    }
-    body { margin: 0; padding: 2.5rem 1.25rem 4rem; font: 16px/1.6 system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); }
-    main { max-width: 720px; margin: 0 auto; display: grid; gap: 1.25rem; }
-    section { padding: 1.35rem 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; }
-    h1 { margin: 0.2rem 0 0.4rem; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; }
-    h2 { margin: 0 0 0.5rem; font-size: 1.2rem; }
-    p { margin: 0.5rem 0 0; color: var(--ink-2); }
-    .eyebrow { margin: 0; font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); font-weight: 600; }
-    a { color: var(--brass); text-underline-offset: 3px; }
-  </style>
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#0A1517">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <header>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="index.html" aria-label="Paradox House home">
+        <svg class="emblem" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M16 1.5 L18.2 4.5 L16 7.5 L13.8 4.5 Z"/>
+          <path d="M16 7.5 V10"/>
+          <path d="M12.5 10 H19.5 V13 H12.5 Z"/>
+          <path d="M9.5 13 H22.5 V16 H9.5 Z"/>
+          <path d="M6.5 16 H25.5 V30.5 H6.5 Z"/>
+          <path d="M12.6 30.5 V24.5 A3.4 3.4 0 0 1 19.4 24.5 V30.5"/>
+          <path class="em-fill" d="M9.6 22.5 V20.2 A1.5 1.5 0 0 1 12.6 20.2 V22.5 Z"/>
+          <path d="M19.4 22.5 V20.2 A1.5 1.5 0 0 1 22.4 20.2 V22.5 Z"/>
+        </svg>
+        <span class="brand-name">Paradox <i>House</i></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="index.html#editions">Demo vs. Full</a>
+        <a href="index.html#support">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap privacy-main" tabindex="-1">
+    <header class="privacy-header">
       <p class="eyebrow">Paradox House · Privacy Policy</p>
       <h1>Privacy &amp; Data</h1>
-      <p>Effective date: 6 December 2026. Paradox House is a free, ad-free, local-first puzzle application published by Amber Abacus for web browsers and Android.</p>
+      <p>
+        Effective date: 6 December 2026. Paradox House is an offline-first puzzle collection published by Amber Abacus across Windows Desktop, web browsers, and Android.
+      </p>
     </header>
-    <section>
-      <p class="eyebrow">1 · On-device storage</p>
-      <h2>What stays on your device</h2>
-      <p>Your room levels, scores, streaks, Story Mode progress, favorites, and preferences (theme, language, audio, motion) are stored locally on your device using browser or app localStorage. No user account or registration is required.</p>
-      <p>Paradox Intelligence is strictly opt-in and off by default. When enabled, structured session metrics (accuracy, hint count, and timed vs. untimed conditions) remain solely on your device with bounded retention and zero personal identifiers.</p>
+
+    <section class="panel privacy-section" aria-labelledby="priv-saves">
+      <p class="eyebrow">1 · Offline-First Storage</p>
+      <h2 id="priv-saves">Local saves stay on your device</h2>
+      <p>
+        Paradox House requires no account, login, or internet connection. Your room levels, scores, streaks, Story Mode progress, favorites, and preferences (theme, language, sound, reduced motion) remain solely on your device:
+      </p>
+      <ul>
+        <li><strong>Web &amp; Mobile builds:</strong> stored locally in browser/app <span class="mono">localStorage</span>.</li>
+        <li><strong>Windows Desktop editions (Demo &amp; Full):</strong> stored locally in <span class="mono">%APPDATA%\com.paradoxhouse.app\progress.json</span> so your Free Demo progress carries seamlessly into the Full Edition.</li>
+        <li><strong>Optional Steam Cloud (upcoming):</strong> if enabled by you through Steam on a future Steam build, save files sync only through Valve’s Steam Auto-Cloud infrastructure under your Steam account settings.</li>
+      </ul>
     </section>
-    <section>
-      <p class="eyebrow">2 · Network &amp; notifications</p>
-      <h2>No tracking by Paradox House itself</h2>
-      <p>Paradox House does not collect personal information and sends zero analytics, behavioural tracking, or crash telemetry to external servers. Fonts (Bodoni Moda, Hanken Grotesk, and DM Mono under SIL Open Font License 1.1), icons, puzzle generators, and scene assets are bundled directly with the application for full offline play.</p>
-      <p>In the Android app, optional daily reminders use on-device operating-system notifications scheduled locally after explicit user permission—no remote push server or device token is used.</p>
+
+    <section class="panel privacy-section" aria-labelledby="priv-notrack">
+      <p class="eyebrow">2 · Zero Analytics, Tracking &amp; Ads</p>
+      <h2 id="priv-notrack">No tracking, telemetry, or ads in paid &amp; demo builds</h2>
+      <p>
+        Paradox House collects no personal information and sends zero analytics, behavioral tracking, third-party pixels, or crash telemetry to external servers. All fonts, icons, puzzle generators, and scene assets are bundled directly with the app and this website.
+      </p>
+      <p>
+        Paid desktop editions, the 10-room Free Demo, the <span class="mono">v1.5.0</span> Android release, and this marketing hub contain <strong>no advertisements</strong>.
+      </p>
     </section>
-    <section id="privAdsSection">
-      <p class="eyebrow">3 · Advertising &amp; third-party SDKs</p>
-      <h2 id="privAds">No ads, no third-party tracking</h2>
-      <p>Paradox House (v1.5.0) is completely free and ad-free. It contains no advertising SDKs, no in-app purchases, no third-party analytics, and does not access your device Advertising ID or share any personal data with third parties.</p>
-      <p>The app is intended for players aged 16 and over. If a future update introduces optional advertising or in-app features, this policy and the store Data Safety disclosures will be updated before that release.</p>
+
+    <section class="panel privacy-section" aria-labelledby="priv-intel">
+      <p class="eyebrow">3 · Optional On-Device Diagnostics</p>
+      <h2 id="priv-intel">Paradox Intelligence (opt-in, local only)</h2>
+      <p>
+        Paradox Intelligence is strictly opt-in and turned off by default. When enabled inside the app, structured session metrics (such as accuracy, hint count, and timed vs. untimed mode) stay exclusively on your device with bounded local retention and zero personal identifiers.
+      </p>
+      <p>
+        In the Android app, optional daily reminders use local on-device operating-system notifications scheduled only after your explicit permission—no remote push server or device token is ever used.
+      </p>
     </section>
-    <section>
-      <p class="eyebrow">4 · Your controls</p>
-      <h2>Export, import, or erase anytime</h2>
-      <p>Open <strong>Progress → Your data</strong> inside Paradox House at any time to export a portable JSON backup, import a saved backup, clear Paradox Intelligence logs, or permanently erase all stored progress from your device.</p>
-    </section>
-    <section id="contact">
-      <p class="eyebrow">5 · Contact</p>
-      <h2>Privacy &amp; app support</h2>
-      <p><strong>Publisher:</strong> Amber Abacus</p>
-      <p><strong>Privacy inquiries:</strong> <a href="mailto:amberabacus.privacy@outlook.com">amberabacus.privacy@outlook.com</a></p>
-      <p><strong>App support:</strong> <a href="mailto:amberabacus.apps@outlook.com">amberabacus.apps@outlook.com</a></p>
+
+    <section class="panel privacy-section" aria-labelledby="priv-controls">
+      <p class="eyebrow">4 · Your Controls &amp; Support Contact</p>
+      <h2 id="priv-controls">Export, erase, or contact us anytime</h2>
+      <p>
+        Inside Paradox House, open <strong>Progress → Your data</strong> at any time to export a portable JSON backup, restore from a backup, clear Paradox Intelligence logs, or permanently erase all stored progress. On Windows desktop, you may also delete <span class="mono">%APPDATA%\com.paradoxhouse.app\progress.json</span> directly.
+      </p>
+      <p>
+        <strong>Publisher:</strong> Amber Abacus<br>
+        <strong>Privacy inquiries:</strong> <a href="mailto:amberabacus.privacy@outlook.com">amberabacus.privacy@outlook.com</a><br>
+        <strong>App support:</strong> <a href="mailto:amberabacus.apps@outlook.com">amberabacus.apps@outlook.com</a>
+      </p>
+      <div class="btn-row">
+        <a class="btn primary" href="index.html">← Back to Paradox House</a>
+        <a class="btn" href="mailto:amberabacus.apps@outlook.com">Contact Support</a>
+      </div>
     </section>
   </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <p>Paradox House · Offline-first puzzles with zero tracking.</p>
+      <div class="foot-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#editions">Demo vs. Full</a>
+        <a href="index.html#support">Support</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
